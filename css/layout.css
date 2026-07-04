@@ -1,0 +1,112 @@
+/* ===========================================================
+   layout.css
+   Page-level layout, resets, and typography.
+   =========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+}
+
+body {
+  background: linear-gradient(180deg, var(--color-bg-canvas) 0%, var(--color-bg-subtle) 320px);
+  color: var(--color-text-primary);
+  font-family: var(--font-ui);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+a {
+  color: var(--color-accent);
+}
+
+/* Thin signature bar across the very top of the page */
+.accent-bar {
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-accent) 0%, #8B7FF0 100%);
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--space-2) var(--space-1) 64px;
+}
+
+/* ---- Brand row ---- */
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-half);
+  margin-bottom: var(--space-2);
+  color: var(--color-text-secondary);
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  color: var(--color-accent);
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  letter-spacing: -0.01em;
+}
+
+/* ---- Header ---- */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  margin: 0 0 var(--space-half) 0;
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 var(--space-half) 0;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--space-2) 0;
+  max-width: 48ch;
+}
+
+.results-heading {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  margin: var(--space-2) 0 var(--space-1) 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

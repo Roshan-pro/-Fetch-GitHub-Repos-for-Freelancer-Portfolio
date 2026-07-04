@@ -1,0 +1,47 @@
+/* ===========================================================
+   tokens.css
+   Single source of truth for color, spacing, type, and elevation.
+   No hex values should appear outside this file.
+   =========================================================== */
+
+:root {
+  /* Neutrals */
+  --color-bg:             #FFFFFF;
+  --color-bg-subtle:      #F8F9FB;
+  --color-bg-canvas:      #F1F2F6;
+  --color-border:         #E4E6EB;
+  --color-border-strong:  #C9CCD4;
+  --color-text-primary:   #12141A;
+  --color-text-secondary: #5B5E68;
+  --color-text-tertiary:  #96989F;
+
+  /* Signature accent — indigo, used deliberately for primary actions,
+     links, and focus states. Never used as background wallpaper. */
+  --color-accent:         #4F46E5;
+  --color-accent-hover:   #4338CA;
+  --color-accent-soft:    #EEF0FF;
+
+  --color-focus:          #4F46E5;
+  --color-error:          #C0362C;
+  --color-error-bg:       #FDEEEC;
+
+  /* Spacing — 16 / 32 rhythm, 8px half-step for tight controls */
+  --space-half: 8px;
+  --space-1:    16px;
+  --space-2:    32px;
+
+  /* Type */
+  --font-display: 'Sora', 'IBM Plex Sans', -apple-system, sans-serif;
+  --font-ui:       'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono:     'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(18, 20, 26, 0.06);
+  --shadow-md: 0 6px 16px rgba(18, 20, 26, 0.08);
+  --shadow-lg: 0 16px 40px rgba(18, 20, 26, 0.14);
+}
